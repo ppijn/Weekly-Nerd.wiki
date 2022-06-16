@@ -1,20 +1,20 @@
 # Weekly Nerd Notes
 
-Weekly Nerd 1
+## Weekly Nerd 1 - Cyd Stumpel
 
-Weekly Nerd 2
+## Weekly Nerd 2 - Alvaro Montoro
 
-Weekly Nerd 3
+## Weekly Nerd 3 - Fenna de Wilde
 
-Weekly Nerd 4
+## Weekly Nerd 4 - Rik Schennink
 
-Weekly Nerd 5
+## Weekly Nerd 5 - Krijn Hoetmeer
 
-Weekly Nerd 6
+## Weekly Nerd 6 - Vitaly Friedman
 
-Weekly Nerd 7
+## Weekly Nerd 7 - Chanel
 
-Weekly Nerd 8
+## Weekly Nerd 8 - Leonie Watson 
 
-Weekly Nerd 9
+## Weekly Nerd 9 - Rian Rietveld
 
