@@ -32,6 +32,16 @@
 - _**Webpack/Vite**_, om het te beelden naar wat we willen
 - _**Babel**_, ...
 
+### **Om Applicaite live te zetten:**
+- Azure
+- Azure DevOps
+
+### **Preview geven van de applicatie:**
+- Dev.projectnaam.nl
+- Acc.projectnaam.nl
+- projectnaam.nl
+
+
 ## Weekly Nerd 8 - Leonie Watson 
 
 ## Weekly Nerd 9 - Rian Rietveld
