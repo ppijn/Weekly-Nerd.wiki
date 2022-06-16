@@ -44,5 +44,37 @@
 
 ## Weekly Nerd 8 - Leonie Watson 
 
+### **Beauty by the ear of the beholder**
+
+### **Architecture**
+- The web (front-end / back-end)
+- VUI architecture (words to code)
+
+### **Character**
+- Many voices
+- Very bad voices at first (format speech)
+- Synthetic speech mostly male, if female the pitch is raised
+- New voices are a lot better
+- Q, the first genderless voice assistant...
+
+### **Design**
+- Reader mode
+- We became so used to visual design, but we don't have any way to do the same for voice design
+- Css Speech model (browsers don't support)
+- More tone differences, clearer voice
+- voice and emphasis elements
+- SSML
+- Use language and accents
+
+### **Content**
+- Describe images
+- Alt text
+- Baloons
+- Give the pictures more context and make it more descriptive
+- Not: Houses in Amsterdam❌
+- But: Beautiful Amsterdam ginger houses next to Amstel River✅
+- Tell something when its active or pressed
+
+
 ## Weekly Nerd 9 - Rian Rietveld
 
