@@ -42,7 +42,7 @@
 - projectnaam.nl
 
 
-## Weekly Nerd 8 - Leonie Watson 
+## Weekly Nerd 8 - Léonie Watson 
 
 ### **Beauty by the ear of the beholder**
 
