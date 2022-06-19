@@ -180,3 +180,46 @@ Designing for Cognative disabilities --> Web Accessibility
 Houdt rekening met iedereen en de situaties. Zorg ervoor dat je dit in je design en accessibility meeneemt
 
 </details>
+
+# Weekly Mingle Notes
+
+<details>
+<summary>Dept</summary>
+
+- Super leuk kantoor pand
+- Leuke mensen
+- Ronleiding was interessant
+- Goeie presentatie gegeven over wat ze precies deden.
+
+Leuk dat ze elk jaar een festival hebben, verder is het niks voor mij want ik vind het niet leuk dat er zo'n hierarchy is en zo ontzettedn veel medewerkers.
+</details>
+
+<details>
+<summary>Voorhoede</summary>
+
+- Werken volgens het Atomic principle
+- We moesten een opdracht maken, namelijk om het design op te splitsen door middel van de atomic principles
+
+Leuk bedrijf, verder zou ik mezelf hier niet echt thuis vinden. Nogmaals iets te veel hierarchy.
+
+</details>
+
+<details>
+<summary>Built in Amsterdam</summary>
+
+- Leuke tour van het kantoor, het is echt een top locatie 
+- Hadden een nieuw en leuk concept voor een online Flagship Store
+- Folkert liet ons wat live coding zien over waar die nu aan het werk mee was. Was erg interessant, ook vooral om te zien hoe ze daadwerkelijk aan de slag gaan
+
+Ik zie mijzelf hier wel zitten, de werksfeer was erg leuk en er was veel meer connectie tusse de 'higherups'en de nieuwste mensen. 
+
+</details>
+
+<details>
+<summary>Label A</summary>
+
+- Korte tour aangezien het niet een gigantisch kantoor is, ik vind dat persoonlijk helemaal niet erg.
+- na de tour kregen we een mini cursus Typescript. Typescript was erg fijn om mee te werken, ookal heb ik er nog weinig ervaring mee. Het was zeke rleuk om even een keer iets mee gedaan te hebben en om te zien hoe veel makkelijker het coderen maakt. 
+
+De presentatie was verder ook nog goed, ze lieten duidelijk merken at ze er alles aan doen om nieuw komers goed opteleiden en dat je zelfs als nieuw persoon je eigen ideeen goed kwijt kan. Ik vind dat persoonlijk altijd heel belangrijk omdat ik altijl vol ideeen zit en je anders weinig inbrengen hebt in het project. 
+</details>
