@@ -1,18 +1,64 @@
 # Weekly Nerd Notes
+<details>
+<summary>Weekly Nerd 1 - Cyd Stumpel</summary>
 
-## Weekly Nerd 1 - Cyd Stumpel
+### Info
+- Jurylid bij de awwwards 
+- Awwwards rondkijken voor inspiratie (mooie interacties)
 
-## Weekly Nerd 2 - Alvaro Montoro
+### **Designen als Developer**
+- Accessibility: Veel mensen gebruiken alleen icons als buttons, veel meer manieren.
+- Responsive design: Wat zie je op zowel de grote als kleine schermen, hoe maak je ze uniek maar toch met dezelfde content.
+- Forms: Als er iets fout gaat, wat doe je dan.
+- Micro interacties: Zitten er animaties op de pagina? Hoe navigeer je door een pagina heen. 
+</details>
 
-## Weekly Nerd 3 - Fenna de Wilde
+<details>
+<summary>Weekly Nerd 2 - Alvaro Montoro</summary>
 
-## Weekly Nerd 4 - Rik Schennink
+### Info
+- Leuke manier van CSS gebruiken.
+- Hij gebruikt css om tekeningen te maken door middel van svg paths.
+- Interessant, hier wil ik me wel in verdiepen.
 
-## Weekly Nerd 5 - Krijn Hoetmeer
+### CSS is niet alleen voor de styling maar ook voor:
+- Accessibility
+- Responsiveness
+- User preferences (Geen javascript, Dark-mode, Highcontrast etc.)
 
-## Weekly Nerd 6 - Vitaly Friedman
+</details>
 
-## Weekly Nerd 7 - Chanel
+<details>
+<summary>Weekly Nerd 3 - Fenna de Wilde</summary>
+
+### Info
+
+- Oud CMD student, werkte voor Build in Amsterdam en werkt nu bij bakken en baeck.
+- Hele mooie website met vette scroll animaties (moooi)
+- Heel goed accessible, tab functie werkt erg goed. Wordt goed opgelet. 
+
+### Website moet voor iedereen toegangelijk zijn en ze wilt de focus zelf goed leggen op:
+ - Focus state
+ - Esc optie als je in een overlay zit en dat je alleen daarin kan tabben.
+
+</details>
+
+<details>
+<summary>Weekly Nerd 4 - Rik Schennink</summary>
+
+_Rik was niet aanwezig, deze weekly nerd was helaas niet verzet._
+</details>
+
+<details>
+<summary>Weekly Nerd 5 - Krijn Hoetmeer</summary>
+</details>
+
+<details>
+<summary>Weekly Nerd 6 - Vitaly Friedman</summary>
+</details>
+
+<details>
+<summary>Weekly Nerd 7 - Chanel</summary>
 
 ### **Git**
 - Debuggen (tussen commits kijken)
@@ -40,9 +86,10 @@
 - Dev.projectnaam.nl
 - Acc.projectnaam.nl
 - projectnaam.nl
+</details>
 
-
-## Weekly Nerd 8 - Léonie Watson 
+<details>
+<summary>Weekly Nerd 8 - Léonie Watson</summary> 
 
 ### **Beauty by the ear of the beholder**
 
@@ -74,7 +121,8 @@
 - Not: Houses in Amsterdam❌
 - But: Beautiful Amsterdam ginger houses next to Amstel River✅
 - Tell something when its active or pressed
+</details>
 
-
-## Weekly Nerd 9 - Rian Rietveld
-
+<details>
+<summary>Weekly Nerd 9 - Rian Rietveld</summary>
+</details>
