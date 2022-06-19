@@ -21,7 +21,7 @@ CSS Animations are really great since they are much more performance based and a
 
 Animation in CSS are a little bit complicated at times but once you understand the basics it gets easier and easier. But what are the basics? Well, every CSS animation starts with the @keyframes tag. We will show you a very basic but fun animation, changing the color of an object. The first the we need to do is gives the animation a name. Once you have given it a name we can decide what we want to change the color of, in this case we are going to do the background color. We want the background to go from red to yellow. The CSS code will look a little like this:
 ```
-@keyframes color{
+@keyframes color {
   from {background-color: red;}
   to {background-color: yellow;}
 }
