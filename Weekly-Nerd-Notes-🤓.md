@@ -51,10 +51,45 @@ _Rik was niet aanwezig, deze weekly nerd was helaas niet verzet._
 
 <details>
 <summary>Weekly Nerd 5 - Krijn Hoetmeer</summary>
+
+**Info**
+
+- Front-end developer (soms backend als het moet)
+- Speelt badminton
+
+**WebApp**
+
+- Probleem: Score bijhouden met badminton is een gedoe en niet handig.
+- Oplossing: Elketrisch scoreboard dat je kan besturen met je telefoon door middel van een QR code
+- Heeft zn eigen CMS gemaakt
+
+**tip:**
+WebApps zijn nooit af, er zijn altijd wel verbeteringen.
+
 </details>
 
 <details>
 <summary>Weekly Nerd 6 - Vitaly Friedman</summary>
+
+**Info**
+
+- Auteur van Smashing Magazine, Designing voor complexe UIS.
+- Helpen de gebruikers door de UI zo makkelijk mogelijk te hoduen maar sommige dingen hebben gewoon meer detail nodig
+
+**Data managers** 
+
+- Lot of data
+
+**Navigation Patterns:**
+Extreem veel manieren van een Navigatie menu (Welke moet je gebruiken?)
+
+- Complex menu, heel veel informatie, heel veel links
+- Menu op hover, is niet handig, niet meer doen
+- Horizontale lagen, je kan er in blijven hangen en is niet duidelijk
+- Sidebar, niemand gebruikt sidebars, mensen will het eerste snel kunnen zien en dat is bovenaan 
+
+_Belangrijk om KPI (Key Perfomance Indicators) te gebruiken bij het maken van een design._
+
 </details>
 
 <details>
@@ -125,4 +160,23 @@ _Rik was niet aanwezig, deze weekly nerd was helaas niet verzet._
 
 <details>
 <summary>Weekly Nerd 9 - Rian Rietveld</summary>
+
+Designing for Cognative disabilities --> Web Accessibility
+
+**Verschillende soorten disabilities:**
+
+**Permanent:**
+- ADHD: Hyperactief en hebben een slechtere focus
+- Autisme: Hebben structuur nodig, slecht met sociaal contact (liever niet bellen)
+- Dyslexie: Hebben liever fotos dan tekst
+- Angst stoornis: Willen weten wat er gaat komen en wat ze te doen staan
+
+**Temporary:**
+- Kater
+- Moeheid
+- Emotioneel (Boos, Verdrietig, Geirriteerd)
+- Niet goed kunnen lezen doordat het donker is bijv. 
+
+Houdt rekening met iedereen en de situaties. Zorg ervoor dat je dit in je design en accessibility meeneemt
+
 </details>
