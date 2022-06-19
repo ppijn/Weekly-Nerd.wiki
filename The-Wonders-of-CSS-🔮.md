@@ -2,4 +2,4 @@
 
 # SVG Path
 
-# Css Animations
+# CSS Animations
