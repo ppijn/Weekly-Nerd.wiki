@@ -22,7 +22,7 @@
 - Betere implementaties dat je kan schrijven
 - Kan security risks geven
 
-### **De Daadwerkelijke Setup: **
+### **De Daadwerkelijke Setup:**
 - Veel eisend
 - Frameworks of libraries gebruiken
 - _**React/Next.js**_ (was makkelijk te leren en is componennt based, goed schaalbaar voor productie beeld)
